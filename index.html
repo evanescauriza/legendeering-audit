@@ -584,6 +584,55 @@
 
     .btn-primary:hover { background: var(--orange-hover); transform: translateY(-1px); }
 
+    .outline-what {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin: 40px 0 36px;
+      text-align: left;
+    }
+
+    .outline-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      background: var(--dark);
+      border: 1px solid rgba(201,168,71,0.15);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+    }
+
+    .outline-icon {
+      font-family: 'Barlow', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      min-width: 28px;
+      margin-top: 2px;
+    }
+
+    .outline-text {
+      font-size: 14px;
+      color: var(--text-2);
+      line-height: 1.65;
+    }
+
+    .outline-text strong {
+      display: block;
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .outline-note {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--text-3);
+      font-style: italic;
+    }
+
     .error-msg {
       display: none;
       margin-top: 20px;
@@ -637,8 +686,8 @@
   <div class="hero-inner">
     <span class="hero-eyebrow">Tom Langan &bull; Talex Media &bull; Two-Time Emmy Award Nominee</span>
     <h1>The <span>Legendeering</span><br>Brand Audit</h1>
-    <p class="hero-sub">"An honest analysis of where your story is working — and where it isn't."</p>
-    <p class="hero-desc">We measure your brand's social media, video, and communications against the five Legendeering directives — the framework created by two-time Emmy Award nominee Tom Langan — to uncover exactly what is holding your brand back and what your first move should be.</p>
+    <p class="hero-sub">"An honest analysis of where your story is working, and where it isn't."</p>
+    <p class="hero-desc">We measure your brand's social media, video, and communications against the five Legendeering directives, the framework created by two-time Emmy Award nominee Tom Langan, to uncover exactly what is holding your brand back and what your first move should be.</p>
     <div class="hero-stat-row">
       <div class="hero-stat"><span class="hero-stat-num">5</span><span class="hero-stat-label">Directives</span></div>
       <div class="hero-stat"><span class="hero-stat-num">24</span><span class="hero-stat-label">Diagnostics</span></div>
@@ -649,7 +698,7 @@
 
 <section class="page-section alt">
   <div class="container">
-    <p class="section-label">Step 01 — Tell Us About Your Brand</p>
+    <p class="section-label">Step 01: Tell Us About Your Brand</p>
     <h2 class="section-title">Client Intake</h2>
     <p class="section-desc">Before we run the audit, give us a baseline on your brand. These details will inform the personalized content concept we generate at the end.</p>
     <div class="form-grid">
@@ -679,7 +728,7 @@
 
 <section class="page-section">
   <div class="container">
-    <p class="section-label">Step 02 — The Audit</p>
+    <p class="section-label">Step 02: The Audit</p>
     <h2 class="section-title">Five Legendeering Directives</h2>
     <p class="section-desc">Work through each section. Check every statement that accurately reflects your brand's current reality. Be honest — the audit only works if the answers are true.</p>
 
@@ -873,41 +922,38 @@
 <section class="page-section generator-section">
   <div class="container">
     <div class="generator-inner">
-      <div class="generator-eyebrow">Powered by the Legendeering Framework</div>
-      <h2 class="generator-title">Your Starter Content Concept</h2>
-      <p class="generator-desc">Based on your audit results and brand intake, Tom Langan's Legendeering framework will generate a personalized episodic video series concept built specifically for your brand's gaps and strengths.</p>
-      <button class="btn-generate" id="generate-btn" onclick="generateConcept()">&#9654; &nbsp;Generate My Content Concept</button>
-      <div class="generating-msg" id="generating-msg">Analyzing your brand through the Legendeering framework...</div>
-      <div class="error-msg" id="error-msg"></div>
-      <div class="concept-output" id="concept-output">
-        <div class="concept-card">
-          <div class="concept-title" id="concept-title"></div>
-          <div class="concept-logline" id="concept-logline"></div>
-          <div class="concept-block">
-            <div class="concept-block-label">Directive Alignment</div>
-            <div class="concept-block-body" id="directive-alignment"></div>
+      <div class="generator-eyebrow">Step 03: Your Custom Series Outline</div>
+      <h2 class="generator-title">Book a Call to Get Your Outline</h2>
+      <p class="generator-desc">Based on your audit results, Tom will build you a custom proposal: a first episode concept and a full series outline designed specifically for your brand, your audience, and your gaps. This is not a template. It is a production-ready starting point built on decades of Emmy-nominated storytelling experience.</p>
+
+      <div class="outline-what">
+        <div class="outline-item">
+          <div class="outline-icon">01</div>
+          <div class="outline-text">
+            <strong>First Episode Concept</strong>
+            A fully developed episode idea with title, premise, story structure, and the specific audience truth it opens with.
           </div>
-          <div class="concept-block">
-            <div class="concept-block-label">Episode Structure (Four Acts)</div>
-            <div class="episode-structure" id="episode-structure"></div>
+        </div>
+        <div class="outline-item">
+          <div class="outline-icon">02</div>
+          <div class="outline-text">
+            <strong>Series Outline</strong>
+            The arc, format, and publishing cadence for an episodic series your audience will actually build a habit around.
           </div>
-          <div class="concept-block">
-            <div class="concept-block-label">First Episode</div>
-            <div class="first-episode-card">
-              <h4 id="first-ep-title"></h4>
-              <p id="first-ep-desc"></p>
-            </div>
-          </div>
-          <div class="concept-block">
-            <div class="concept-block-label">Why Now</div>
-            <div class="why-now-box" id="why-now"></div>
-          </div>
-          <div class="concept-cta">
-            <p>Ready to bring this to life? Let's talk.</p>
-            <a href="https://www.talexmedia.com/contact" target="_blank" class="btn-primary">Book a Call with Tom</a>
+        </div>
+        <div class="outline-item">
+          <div class="outline-icon">03</div>
+          <div class="outline-text">
+            <strong>Directive Roadmap</strong>
+            A breakdown of which Legendeering directives your brand needs to activate first, and in what order.
           </div>
         </div>
       </div>
+
+      <a href="https://www.talexmedia.com/contact" target="_blank" class="btn-generate" style="text-decoration:none; display:inline-flex; margin-top:12px;">
+        &#9654; &nbsp;Book a Call with Tom
+      </a>
+      <p class="outline-note">30-minute call. No pitch. Just the outline.</p>
     </div>
   </div>
 </section>
@@ -924,37 +970,35 @@
 </footer>
 
 <script>
-  const ANTHROPIC_API_KEY = 'YOUR_KEY_HERE';
-
   const sectionInsights = {
     1: {
-      critical: "Without a clear, emotionally resonant story at the center of your brand, every other marketing effort becomes transactional. Story is not decoration in the Legendeering framework — it is the vehicle. This is where the work begins.",
+      critical: "Without a clear, emotionally resonant story at the center of your brand, every other marketing effort becomes transactional. Story is not decoration in the Legendeering framework. It is the vehicle. This is where the work begins.",
       gap: "You have story instincts, but the structure is inconsistent. Clients can feel when a brand does not fully own its narrative. The good news: the raw material is there. Legendeering turns that instinct into a repeatable, legendary system.",
       strong: "Your story infrastructure is solid. The foundation of the Legendeering framework is in place. The next step is deepening the legend and making it undeniable."
     },
     2: {
       critical: "If the first thing you ask of your audience is their time, attention, or money before you have earned it, you are building on sand. The Legendeering approach flips this: serve first, sell second. Every great media brand starts here.",
       gap: "You are giving value in places, but it is not yet a consistent commitment. The gap between occasional generosity and relentless value delivery is where most brands stall. Closing it is what separates the followed from the forgotten.",
-      strong: "Leading with value is already part of your brand's DNA. This is the hardest directive to hold when revenue pressure mounts — and you are holding it. Now we make sure the value you are giving is tied to a strategy that compounds over time."
+      strong: "Leading with value is already part of your brand's DNA. This is the hardest directive to hold when revenue pressure mounts, and you are holding it. Now we make sure the value you are giving is tied to a strategy that compounds over time."
     },
     3: {
-      critical: "Audiences today can detect performance from a mile away. If the story you tell publicly does not match the story you live privately, that gap will show up on camera. Relentless authenticity is not just a directive — it is your competitive moat.",
+      critical: "Audiences today can detect performance from a mile away. If the story you tell publicly does not match the story you live privately, that gap will show up on camera. Relentless authenticity is not just a directive. It is your competitive moat.",
       gap: "There are moments of real authenticity in your content, but they are surrounded by managed messaging. The goal is to make authenticity the baseline, not the exception. When it is, trust builds at a rate no paid media can replicate.",
-      strong: "Authenticity is one of the rarest and most valuable assets in brand media. You have it. The opportunity now is to systematize it — to make sure it scales with your production quality rather than getting polished away as you grow."
+      strong: "Authenticity is one of the rarest and most valuable assets in brand media. You have it. The opportunity now is to systematize it, to make sure it scales with your production quality rather than getting polished away as you grow."
     },
     4: {
-      critical: "Brands that talk about themselves lose. Brands that talk about their audience win. This is not a philosophy — it is the pattern behind every media brand that has built a genuinely loyal following. The switch in perspective is simple. The discipline to maintain it is not.",
+      critical: "Brands that talk about themselves lose. Brands that talk about their audience win. This is not a philosophy. It is the pattern behind every media brand that has built a genuinely loyal following. The switch in perspective is simple. The discipline to maintain it is not.",
       gap: "You are centering the audience in some areas, but company-first content is still crowding out the signal. A quick audit of your last 30 posts will show you the ratio. The goal is 80% audience-first, 20% brand. Most brands are the inverse.",
       strong: "Audience-first content is already your orientation. That is a significant competitive advantage. Now the work is making sure every new piece of content passes the 'is this for them, not us' test before it publishes."
     },
     5: {
-      critical: "Facts without story are forgettable. Story without facts is unbelievable. The Legendeering framework sequences them deliberately: story opens, facts close the case. Right now your content may be leading with the wrong element — and losing the audience before the proof even lands.",
+      critical: "Facts without story are forgettable. Story without facts is unbelievable. The Legendeering framework sequences them deliberately: story opens, facts close the case. Right now your content may be leading with the wrong element, losing the audience before the proof even lands.",
       gap: "Story is present in your content, but it is not yet the consistent opening move. The brands that win on video are the ones where every piece starts with a human truth before it makes a business claim. That structural shift is often the single biggest lever for engagement.",
       strong: "Starting with story is already how you think about content. That structural discipline is what separates good content from content that gets shared. The refinement from here is tightening the four-act sequence so every episode delivers emotional payoff before the logical case."
     },
     6: {
-      critical: "Inconsistency is the silent brand killer. An audience that cannot predict when you will show up will eventually stop looking for you. Consistency is not just a posting cadence — it is a contract with your audience. Right now that contract is not fully in place.",
-      gap: "You are showing up, but not reliably enough for the audience to build a habit around you. The gap between irregular and consistent is where most brand media efforts die. A publishing system — not willpower — is what closes it.",
+      critical: "Inconsistency is the silent brand killer. An audience that cannot predict when you will show up will eventually stop looking for you. Consistency is not just a posting cadence. It is a contract with your audience. Right now that contract is not fully in place.",
+      gap: "You are showing up, but not reliably enough for the audience to build a habit around you. The gap between irregular and consistent is where most brand media efforts die. A publishing system, not willpower, is what closes it.",
       strong: "Consistency is one of the five directives, and you are delivering on it. That is a genuine differentiator. The opportunity now is making sure your consistency is compounding — that each piece of content is part of a body of work that builds toward something legendary."
     }
   };
@@ -1019,89 +1063,6 @@
 
   function toggleSection(id) {
     document.getElementById(id).classList.toggle('open');
-  }
-
-  async function generateConcept() {
-    const brandName = document.getElementById('brand-name').value || 'This Brand';
-    const industry = document.getElementById('industry').value || 'Not specified';
-    const channels = document.getElementById('channels').value || 'Not specified';
-    const goal = document.getElementById('goal').value || 'Not specified';
-    const description = document.getElementById('description').value || 'Not provided';
-
-    const titles = ['The Value of Story','Give Without Expectation','Relentless Authenticity','It Is Not About You','Start With Story','Consistency Is Key'];
-    const auditLines = [];
-    for (let i = 1; i <= 6; i++) {
-      const score = getScore(i);
-      auditLines.push(`${titles[i-1]}: ${getLabel(getStatus(score))} (${score}/4)`);
-    }
-
-    const userMessage = `Client Brand Information:\nBrand Name: ${brandName}\nIndustry: ${industry}\nCurrent Channels: ${channels}\nPrimary Goal: ${goal}\nBrand Description: ${description}\n\nAudit Results:\n${auditLines.join('\n')}`;
-
-    const systemPrompt = `You are Tom Langan, creator of the Legendeering framework and founder of Talex Media. You are a two-time Emmy Award nominee with decades of experience in television and brand video production. Based on the client audit results and their brand information provided, generate a personalized starter content concept for them. The concept must follow the Legendeering framework: it must lead with value, be relentlessly authentic, center the audience not the brand, open with a story, and be executable as a repeatable episodic video series. Return your response as a JSON object with these exact keys: concept_title (short punchy series name in title case), logline (one sentence that captures the concept, written like a TV logline), directive_alignment (2-3 sentences on which Legendeering directives this concept addresses and why), episode_structure (an object with keys act_1, act_2, act_3, act_4, each being a string with a label and brief description of what happens in that act), first_episode (an object with keys title and description), why_now (1-2 sentences on why this is the right first move given their audit gaps). Return only valid JSON, no markdown, no preamble.`;
-
-    const btn = document.getElementById('generate-btn');
-    const genMsg = document.getElementById('generating-msg');
-    const errMsg = document.getElementById('error-msg');
-    const output = document.getElementById('concept-output');
-
-    btn.disabled = true;
-    genMsg.style.display = 'block';
-    errMsg.style.display = 'none';
-    output.style.display = 'none';
-
-    try {
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
-        method: 'POST',
-        headers: {
-          'x-api-key': ANTHROPIC_API_KEY,
-          'anthropic-version': '2023-06-01',
-          'content-type': 'application/json',
-          'anthropic-dangerous-request-allowed': 'true'
-        },
-        body: JSON.stringify({
-          model: 'claude-sonnet-4-20250514',
-          max_tokens: 1000,
-          system: systemPrompt,
-          messages: [{ role: 'user', content: userMessage }]
-        })
-      });
-
-      if (!response.ok) {
-        const err = await response.json();
-        throw new Error(err.error?.message || `API error: ${response.status}`);
-      }
-
-      const data = await response.json();
-      const concept = JSON.parse(data.content[0].text.trim());
-
-      document.getElementById('concept-title').textContent = concept.concept_title;
-      document.getElementById('concept-logline').textContent = concept.logline;
-      document.getElementById('directive-alignment').textContent = concept.directive_alignment;
-
-      const acts = concept.episode_structure;
-      document.getElementById('episode-structure').innerHTML = `
-        <div class="episode-act"><strong>Act 1</strong>${acts.act_1}</div>
-        <div class="episode-act"><strong>Act 2</strong>${acts.act_2}</div>
-        <div class="episode-act"><strong>Act 3</strong>${acts.act_3}</div>
-        <div class="episode-act"><strong>Act 4</strong>${acts.act_4}</div>
-      `;
-
-      document.getElementById('first-ep-title').textContent = concept.first_episode.title;
-      document.getElementById('first-ep-desc').textContent = concept.first_episode.description;
-      document.getElementById('why-now').textContent = concept.why_now;
-
-      output.style.display = 'block';
-      output.scrollIntoView({ behavior: 'smooth', block: 'start' });
-
-    } catch (err) {
-      let msg = err.message;
-      if (msg.includes('YOUR_KEY_HERE')) msg = 'Please set your Anthropic API key in the ANTHROPIC_API_KEY variable at the top of the script.';
-      errMsg.textContent = `Error: ${msg}`;
-      errMsg.style.display = 'block';
-    } finally {
-      btn.disabled = false;
-      genMsg.style.display = 'none';
-    }
   }
 </script>
 </body>
